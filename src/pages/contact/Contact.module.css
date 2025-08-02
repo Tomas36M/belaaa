@@ -1,0 +1,128 @@
+/* src/pages/Contact.module.css */
+.heroSection {
+    background: linear-gradient(135deg, #2c3e50 0%, #4a6491 100%);
+    color: white;
+    padding: 100px 0 70px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.heroTitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 15px;
+}
+
+.heroSubtitle {
+    font-size: 1.4rem;
+    opacity: 0.9;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.contactContainer {
+    padding-bottom: 80px;
+}
+
+.infoCard,
+.formCard {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    padding: 40px;
+    height: 100%;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.sectionTitle {
+    font-family: 'Playfair Display', serif;
+    color: #2c3e50;
+    font-size: 2.1rem;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e63946;
+    display: inline-block;
+}
+
+.contactItem {
+    display: flex;
+    margin-bottom: 25px;
+}
+
+.contactIcon {
+    font-size: 1.8rem;
+    color: #e63946;
+    margin-right: 20px;
+    min-width: 40px;
+}
+
+.contactType {
+    color: #2c3e50;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.officeHours {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 3px solid #e63946;
+}
+
+.formDescription {
+    color: #6c757d;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+.submitButton {
+    background: #e63946;
+    border: none;
+    padding: 14px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.submitButton:hover {
+    background: #c1121f;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(230, 57, 70, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .heroTitle {
+        font-size: 2.8rem;
+    }
+
+    .heroSubtitle {
+        font-size: 1.2rem;
+    }
+
+    .sectionTitle {
+        font-size: 1.8rem;
+    }
+
+    .infoCard,
+    .formCard {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .heroSection {
+        padding: 80px 0 50px;
+    }
+
+    .contactItem {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .contactIcon {
+        margin-bottom: 10px;
+    }
+}

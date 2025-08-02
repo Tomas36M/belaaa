@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://isabelamunevar.com/sitemap.xml
+
+# Disallow crawling of certain file types
+Disallow: /src/
+Disallow: /*.css$
+Disallow: /*.js$
+Disallow: /*.json$
+
+# Allow crawling of main content areas
+Allow: /
+Allow: /research
+Allow: /teaching
+Allow: /contact

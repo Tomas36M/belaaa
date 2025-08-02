@@ -1,0 +1,139 @@
+.featuredSection {
+    padding-top: 1rem;
+    background: #f8fafb;
+    position: relative;
+    overflow: hidden;
+}
+
+.sectionHeader {
+    text-align: center;
+}
+
+.sectionTitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #2d3436;
+    margin-bottom: 0.5rem;
+}
+
+.titleLine {
+    width: 80px;
+    height: 3px;
+    background: #e63946;
+    margin: 0 auto 1rem;
+}
+
+
+.paperCard {
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.05);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    height: 100%;
+    overflow: hidden;
+    background: white;
+}
+
+.paperCard:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+.cardHeader {
+    position: relative;
+    padding-right: 80px;
+    margin-bottom: 1.2rem;
+}
+
+.yearBadge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: rgba(230, 57, 70, 0.1);
+    color: #e63946;
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.paperTitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: #2d3436;
+    line-height: 1.3;
+    margin-bottom: 0;
+}
+
+.authors {
+    color: #7f8c8d;
+    font-size: 0.95rem;
+    font-style: italic;
+    margin-bottom: 1.5rem;
+}
+
+.description {
+    color: #4a4a4a;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+}
+
+.cardFooter {
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+    padding-top: 1.5rem;
+}
+
+.linkButton {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    color: #e63946 !important;
+    text-decoration: none !important;
+    font-weight: 500;
+    padding: 0.8rem 1.5rem;
+    border: 1px solid rgba(230, 57, 70, 0.2);
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.linkButton:hover {
+    background: rgba(230, 57, 70, 0.05);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(230, 57, 70, 0.1);
+}
+
+.linkButton svg {
+    transition: transform 0.3s ease;
+}
+
+.linkButton:hover svg {
+    transform: translateY(2px);
+}
+
+@media (max-width: 992px) {
+    .featuredSection {
+        padding: 4rem 0;
+    }
+
+    .sectionTitle {
+        font-size: 1.8rem;
+    }
+
+    .paperTitle {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .sectionTitle {
+        font-size: 1.6rem;
+    }
+
+    .sectionSubtitle {
+        font-size: 1rem;
+    }
+
+    .paperCard {
+        margin-bottom: 2rem;
+    }
+}

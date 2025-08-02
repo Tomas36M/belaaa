@@ -4,7 +4,7 @@ import styles from './Navbar.module.css';
 
 export default function Navigation() {
     return (
-        <Navbar expand="lg" fixed="top" className={styles.navbar}>
+        <Navbar expand="lg" sticky="top" className={styles.navbar}>
             <Container fluid>
                 {/* Brand como Link de React Router */}
                 <Navbar.Brand as={Link} to="/" className={styles.brand}>
@@ -20,13 +20,6 @@ export default function Navigation() {
                         <Nav.Link as={Link} to="/research" className={styles.navLink}>
                             Research
                         </Nav.Link>
-                        
-                        {/* Enlace de contacto interno */}
-                        <Nav.Link as={Link} to="/contact" className={styles.navLink}>
-                            Contact
-                        </Nav.Link>
-                        
-                        {/* Enlaces externos con target y rel */}
                         <Nav.Link 
                             href="https://drive.google.com/file/d/1-3cDnAZkriPOyRf-UxvzcHNYCrDJY17p/view?usp=sharing" 
                             target="_blank" 

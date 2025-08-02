@@ -15,8 +15,6 @@
 }
 
 .mainContent {
-    
-    margin-top: 40px;
     display: grid;
     grid-template-columns: 1fr 1fr;
     height: calc(100vh - var(--navbar-height) - var(--footer-height));
@@ -47,7 +45,7 @@
 
 /* Columna de texto */
 .textColumn {
-    padding: 4rem 5rem;
+    padding: 2rem 3rem;
     overflow-y: auto;
     background: white;
     box-shadow: var(--elegant-shadow);
@@ -85,7 +83,7 @@
     font-size: 1.3rem;
     color: #7f8c8d;
     font-weight: 400;
-    margin-bottom: 3rem;
+    margin-bottom: 1.5rem;
     letter-spacing: 0.5px;
 }
 

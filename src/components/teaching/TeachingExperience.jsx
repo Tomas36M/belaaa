@@ -34,6 +34,12 @@ const TeachingExperience = () => {
                     role: "Teacher Assistant to Professor Judith Scott-Clayton",
                     course: "Economics and Education",
                     level: "Master's level"
+                },
+                {
+                    period: "Aug 2019 – Dec 2019",
+                    role: "Teacher Assistant to Professor Judith Scott-Clayton",
+                    course: "Economics and Education",
+                    level: "Master's level"
                 }
             ]
         }
@@ -42,6 +48,10 @@ const TeachingExperience = () => {
     return (
         <section className={styles.section}>
             <Container fluid>
+                <div className={styles.sectionHeader}>
+                    <h2 className={styles.sectionTitle}>Teaching Experience</h2>
+                    <div className={styles.titleLine}></div>
+                </div>
                 <Row className="g-4">
                     {experiences.map((exp, index) => (
                         <Col md={6} key={index}>

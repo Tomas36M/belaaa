@@ -1,14 +1,24 @@
 .section {
-  padding: 2rem 0;
+  padding: 1rem 0;
   background: #f8f9fa;
 }
 
+.sectionHeader {
+    text-align: center;
+}
+
 .sectionTitle {
-  font-family: 'Playfair Display', serif;
-  font-size: 2.2rem;
-  color: #2d3436;
-  margin-bottom: 3rem;
-  text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #2d3436;
+    margin-bottom: 0.8rem;
+}
+
+.titleLine {
+    width: 80px;
+    height: 3px;
+    background: #e63946;
+    margin: 0 auto 1rem;
 }
 
 .experienceCard {

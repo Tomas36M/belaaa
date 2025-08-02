@@ -1,5 +1,7 @@
 import { Accordion, Container } from 'react-bootstrap';
+import { Helmet } from 'react-helmet';
 import { papers } from './papers.js';
+import { researchPageStructuredData } from '../../utils/structuredData.js';
 import styles from './Research.module.css';
 
 const Research = () => {
@@ -40,21 +42,41 @@ const Research = () => {
     );
 
     return (
-        <section className={styles.researchSection}>
-            <Container fluid>
-                {/* Work in Progress */}
-                {renderSection('Work in Progress', papers.workInProgress)}
+        <>
+            <Helmet>
+                <title>Research Publications | Isabela Munevar, Ph.D. Economics</title>
+                <meta name="description" content="Explore Isabela Munevar's research publications and work in progress. Specializing in Development Economics, Economics of Education, Catholic schools impact, and educational policy in Latin America." />
+                <meta name="keywords" content="Isabela Munevar, economics research, development economics, education economics, Catholic schools, Chile education, Colombia education, peer reviewed publications, policy briefs, book chapters" />
+                <meta name="author" content="Isabela Munevar Escalante" />
+                <meta property="og:title" content="Research Publications | Isabela Munevar, Ph.D. Economics" />
+                <meta property="og:description" content="Explore Isabela Munevar's research publications and work in progress in Development Economics and Economics of Education." />
+                <meta property="og:type" content="website" />
+                <meta property="og:url" content={`${window.location.origin}/research`} />
+                <meta name="twitter:card" content="summary_large_image" />
+                <meta name="twitter:title" content="Research Publications | Isabela Munevar, Ph.D. Economics" />
+                <meta name="twitter:description" content="Explore Isabela Munevar's research publications and work in progress in Development Economics and Economics of Education." />
+                <link rel="canonical" href={`${window.location.origin}/research`} />
+                <script type="application/ld+json">
+                    {JSON.stringify(researchPageStructuredData)}
+                </script>
+            </Helmet>
+            
+            <section className={styles.researchSection}>
+                <Container fluid>
+                    {/* Work in Progress */}
+                    {renderSection('Work in Progress', papers.workInProgress)}
 
-                {/* Peer Reviewed */}
-                {renderSection('Peer Reviewed Publications', papers.publications.peerReviewed)}
+                    {/* Peer Reviewed */}
+                    {renderSection('Peer Reviewed Publications', papers.publications.peerReviewed)}
 
-                {/* Policy Briefs */}
-                {renderSection('Policy Briefs', papers.publications.policyBriefs)}
+                    {/* Policy Briefs */}
+                    {renderSection('Policy Briefs', papers.publications.policyBriefs)}
 
-                {/* Book Chapters */}
-                {renderSection('Book Chapters', papers.publications.bookChapters)}
-            </Container>
-        </section>
+                    {/* Book Chapters */}
+                    {renderSection('Book Chapters', papers.publications.bookChapters)}
+                </Container>
+            </section>
+        </>
     );
 };
 

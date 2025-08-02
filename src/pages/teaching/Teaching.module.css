@@ -1,0 +1,255 @@
+/* Teaching Page Styles */
+.teachingPage {
+    min-height: 100vh;
+    padding: 2rem 0;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.heroSection {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding: 2rem 0;
+}
+
+.pageTitle {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.pageSubtitle {
+    font-size: 1.2rem;
+    color: #6c757d;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.sectionCard {
+    border: none;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    margin-bottom: 2rem;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sectionCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.sectionCard .card-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    padding: 1.5rem;
+}
+
+.sectionTitle {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.sectionCard .card-body {
+    padding: 2rem;
+}
+
+/* Academic Positions Styles */
+.positionHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    gap: 1rem;
+}
+
+.positionTitle {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin: 0;
+}
+
+.institution {
+    font-size: 1rem;
+    color: #6c757d;
+    margin: 0.25rem 0 0 0;
+}
+
+.period {
+    font-size: 0.9rem;
+    color: #495057;
+    font-weight: 500;
+    background: #e9ecef;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.coursesList {
+    list-style: none;
+    padding: 0;
+    margin-top: 1rem;
+}
+
+.coursesList li {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 0.5rem 1rem;
+    margin: 0.5rem 0;
+    border-radius: 25px;
+    display: inline-block;
+    margin-right: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Research Supervision Styles */
+.supervisionItem {
+    border-bottom: 1px solid #e9ecef;
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.supervisionItem:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.supervisionLevel {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 0.5rem;
+}
+
+.supervisionCount {
+    font-size: 1rem;
+    color: #667eea;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.supervisionTopics {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin: 0;
+    font-style: italic;
+}
+
+/* Teaching Philosophy Styles */
+.philosophyText {
+    color: #495057;
+    line-height: 1.7;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Accordion Customization */
+.sectionCard .accordion-item {
+    border: none;
+    margin-bottom: 1rem;
+}
+
+.sectionCard .accordion-item:last-child {
+    margin-bottom: 0;
+}
+
+.sectionCard .accordion-header {
+    border-radius: 10px;
+}
+
+.sectionCard .accordion-button {
+    background: #f8f9fa;
+    border: none;
+    border-radius: 10px !important;
+    padding: 1.25rem;
+    box-shadow: none;
+    color: #495057;
+    font-weight: 500;
+}
+
+.sectionCard .accordion-button:not(.collapsed) {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.sectionCard .accordion-button:focus {
+    box-shadow: none;
+    border: none;
+}
+
+.sectionCard .accordion-body {
+    padding: 1.5rem;
+    background: #f8f9fa;
+    border-radius: 0 0 10px 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .pageTitle {
+        font-size: 2.5rem;
+    }
+    
+    .pageSubtitle {
+        font-size: 1.1rem;
+    }
+    
+    .positionHeader {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .period {
+        margin-top: 0.5rem;
+    }
+    
+    .coursesList li {
+        display: block;
+        margin-right: 0;
+        margin-bottom: 0.5rem;
+    }
+    
+    .sectionCard .card-body {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .teachingPage {
+        padding: 1rem 0;
+    }
+    
+    .pageTitle {
+        font-size: 2rem;
+    }
+    
+    .heroSection {
+        margin-bottom: 2rem;
+        padding: 1rem 0;
+    }
+    
+    .sectionCard .card-header {
+        padding: 1rem;
+    }
+    
+    .sectionCard .card-body {
+        padding: 1rem;
+    }
+    
+    .sectionCard .accordion-button {
+        padding: 1rem;
+    }
+    
+    .sectionCard .accordion-body {
+        padding: 1rem;
+    }
+}

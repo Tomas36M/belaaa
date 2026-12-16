@@ -10,7 +10,8 @@ export const papers = {
         {
             title: "Ciempiés Digital: Walking Groups Coordinated by a Digital Platform in Santiago",
             authors: ["Isabela Munevar", "Rafael Hernandez-Pachon", "Christopher Neilson"],
-            year: 2026
+            year: 2026,
+            description: "Work in progress. Ciempiés is a program in Bogotá, Colombia, that organizes children into walking groups to school led by paid monitors. In Santiago, we are testing a version of the program in which a digital platform with an AI coordinator replaces the paid monitors. We want to learn whether walking groups can be sustained at lower cost and whether they reduce the time and coordination costs of getting children to school, improve attendance, and foster cooperation among families."
         },
         {
             title: "Commuting to school together: evidence from Bogota Ciempies",

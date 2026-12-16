@@ -1,6 +1,5 @@
 import { Card, Container, Row, Col } from 'react-bootstrap';
 import styles from './TeachingExperience.module.css';
-import uniandesLogo from '../../assets/logos/uniandes-logo.png';
 import columbiaLogo from '../../assets/logos/columbia-logo.png';
 import uandesLogo from '../../assets/logos/uandes-logo.png';
 
@@ -16,25 +15,6 @@ const TeachingExperience = () => {
                     role: "Assistant Professor",
                     course: "Principles of Microeconomics",
                     level: "Undergraduate level, taught in English"
-                }
-            ]
-        },
-        {
-            university: "Los Andes University",
-            location: "Bogotá, Colombia",
-            logo: uniandesLogo,
-            positions: [
-                {
-                    period: "Jan 2015 – June 2017",
-                    role: "Teacher Assistant to Professor Guillermo Perry",
-                    course: "Introduction to Colombian Economy",
-                    level: "Undergraduate level"
-                },
-                {
-                    period: "Aug 2014 – Dec 2015",
-                    role: "Teacher Assistant to Professor David Bardey",
-                    course: "Introduction to Microeconomics",
-                    level: "Undergraduate level"
                 }
             ]
         },

@@ -10,6 +10,7 @@ const Teaching = () => {
             position: "Assistant Professor of Economics",
             period: "2024 - Present",
             courses: [
+                "Principles of Microeconomics (undergraduate, taught in English)",
                 "Development Economics",
                 "Economics of Education",
                 "Applied Econometrics"

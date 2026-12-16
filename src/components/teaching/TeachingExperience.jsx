@@ -2,9 +2,23 @@ import { Card, Container, Row, Col } from 'react-bootstrap';
 import styles from './TeachingExperience.module.css';
 import uniandesLogo from '../../assets/logos/uniandes-logo.png';
 import columbiaLogo from '../../assets/logos/columbia-logo.png';
+import uandesLogo from '../../assets/logos/uandes-logo.png';
 
 const TeachingExperience = () => {
     const experiences = [
+        {
+            university: "Universidad de los Andes",
+            location: "Santiago, Chile",
+            logo: uandesLogo,
+            positions: [
+                {
+                    period: "Mar 2026 – Present",
+                    role: "Assistant Professor",
+                    course: "Principles of Microeconomics",
+                    level: "Undergraduate level, taught in English"
+                }
+            ]
+        },
         {
             university: "Los Andes University",
             location: "Bogotá, Colombia",

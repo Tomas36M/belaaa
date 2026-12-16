@@ -28,12 +28,6 @@ const TeachingExperience = () => {
                     role: "Teacher Assistant to Professor Judith Scott-Clayton",
                     course: "Economics and Education",
                     level: "Master's level"
-                },
-                {
-                    period: "Aug 2019 – Dec 2019",
-                    role: "Teacher Assistant to Professor Judith Scott-Clayton",
-                    course: "Economics and Education",
-                    level: "Master's level"
                 }
             ]
         }

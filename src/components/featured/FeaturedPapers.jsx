@@ -4,11 +4,11 @@ import styles from './FeaturedPapers.module.css';
 const FeaturedPapers = () => {
     const papers = [
         {
-            title: "Catholic schools and student performance: Evidence from Chile’s school-admission lottery (JMP)",
+            title: "The Catholic School Advantage Revisited: Evidence from Chile’s Admission Lotteries",
             authors: ["Isabela Munevar"],
-            year: 2023,
-            link: "https://drive.google.com/file/d/1-3cDnAZkriPOyRf-UxvzcHNYCrDJY17p/view?usp=sharing",
-            description: "Based on Chilean data leveraging school admission lotteries to address selection bias, this study finds that attending Catholic schools significantly improves student outcomes compared to public secular schools. Causal estimates show a 17 percent increase in taking the college entry exam (CEE), with probabilities of scoring above the national mean rising by 33 percent in math and 45 percent in reading, alongside higher college application and acceptance rates. However, Catholic schools increase dropout rates for low-ability males, and while positive CEE effects are driven by females, these schools deter female students from pursuing STEM majors. Survey evidence indicates Catholic schools employ stricter discipline and promote greater parent involvement, resembling high-achieving charters."
+            year: 2026,
+            link: "https://drive.google.com/file/d/1-5JNUE-YsvcwkM-lyoXolypNQJba7_8X/view?usp=sharing",
+            description: "Using admission lotteries in Chile, where religious and secular voucher schools are funded under the same rules, I estimate the effects of attending a Catholic school. Following five cohorts of ninth-grade applicants, I find small gains in test scores, but no larger than those in secular voucher schools. Catholic schooling does not improve grade progression and leads to lower school grades and fewer university admission offers. Finally, observational measures of school effectiveness predict gains in test performance and school grades about five times as large as those estimated using the lotteries."
         },
         {
             title: "The impact of decentralized decision-making on student outcomes and teacher quality: Evidence from Colombia",

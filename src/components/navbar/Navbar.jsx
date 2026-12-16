@@ -21,15 +21,6 @@ export default function Navigation() {
                             Research
                         </Nav.Link>
                         <Nav.Link 
-                            href="https://drive.google.com/file/d/1-3cDnAZkriPOyRf-UxvzcHNYCrDJY17p/view?usp=sharing" 
-                            target="_blank" 
-                            rel="noopener noreferrer" 
-                            className={styles.navLink}
-                        >
-                            JMP
-                        </Nav.Link>
-                        
-                        <Nav.Link 
                             href="https://drive.google.com/file/d/1-7FQISgfFtMCkf7RBzzbssxEuIuWUS8B/view?usp=sharing" 
                             target="_blank" 
                             rel="noopener noreferrer" 

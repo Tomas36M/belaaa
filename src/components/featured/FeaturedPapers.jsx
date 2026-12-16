@@ -4,11 +4,11 @@ import styles from './FeaturedPapers.module.css';
 const FeaturedPapers = () => {
     const papers = [
         {
-            title: "Catholic schools and student performance: Evidence from Chile’s school-admission lottery (JMP)",
+            title: "The Catholic School Advantage Revisited: Evidence from Chile’s Admission Lotteries",
             authors: ["Isabela Munevar"],
-            year: 2023,
-            link: "https://drive.google.com/file/d/1-3cDnAZkriPOyRf-UxvzcHNYCrDJY17p/view?usp=sharing",
-            description: "Based on Chilean data leveraging school admission lotteries to address selection bias, this study finds that attending Catholic schools significantly improves student outcomes compared to public secular schools. Causal estimates show a 17 percent increase in taking the college entry exam (CEE), with probabilities of scoring above the national mean rising by 33 percent in math and 45 percent in reading, alongside higher college application and acceptance rates. However, Catholic schools increase dropout rates for low-ability males, and while positive CEE effects are driven by females, these schools deter female students from pursuing STEM majors. Survey evidence indicates Catholic schools employ stricter discipline and promote greater parent involvement, resembling high-achieving charters."
+            year: 2026,
+            link: "https://drive.google.com/file/d/1-5JNUE-YsvcwkM-lyoXolypNQJba7_8X/view?usp=sharing",
+            description: "Catholic schools consistently outperform public schools, but whether this advantage reflects school effectiveness or student selection remains an open question. I provide the first evidence from centralized admission lotteries that distinguish Catholic from secular voucher schooling under common funding and admission rules. Following five cohorts of ninth-grade applicants in Chile, I find modest academic gains from Catholic schooling, no larger than those from secular voucher schooling. Despite these gains, students receive lower grades and are less likely to enter university. Finally, observational measures of school value-added predict gains in test performance and grades about five times as large as the lottery estimates, with historical selectivity accounting for a third of the Catholic advantage in mathematics value-added."
         },
         {
             title: "The impact of decentralized decision-making on student outcomes and teacher quality: Evidence from Colombia",

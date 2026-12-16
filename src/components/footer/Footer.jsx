@@ -27,7 +27,6 @@ const Footer = () => {
                             <h4 className={styles.sectionTitle}>Academic Resources</h4>
                             <div className={styles.links}>
                                 <a href="https://drive.google.com/file/d/1-7FQISgfFtMCkf7RBzzbssxEuIuWUS8B/view" className={styles.link}>Curriculum Vitae</a>
-                                <a href="https://drive.google.com/file/d/1-3cDnAZkriPOyRf-UxvzcHNYCrDJY17p/view" className={styles.link}>Job Market Paper</a>
                                 <Link to='/research' className={styles.link}>Research Portfolio</Link>
                             </div>
                         </div>

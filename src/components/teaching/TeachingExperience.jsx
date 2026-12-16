@@ -1,26 +1,20 @@
 import { Card, Container, Row, Col } from 'react-bootstrap';
 import styles from './TeachingExperience.module.css';
-import uniandesLogo from '../../assets/logos/uniandes-logo.png';
 import columbiaLogo from '../../assets/logos/columbia-logo.png';
+import uandesLogo from '../../assets/logos/uandes-logo.png';
 
 const TeachingExperience = () => {
     const experiences = [
         {
-            university: "Los Andes University",
-            location: "Bogotá, Colombia",
-            logo: uniandesLogo,
+            university: "Universidad de los Andes",
+            location: "Santiago, Chile",
+            logo: uandesLogo,
             positions: [
                 {
-                    period: "Jan 2015 – June 2017",
-                    role: "Teacher Assistant to Professor Guillermo Perry",
-                    course: "Introduction to Colombian Economy",
-                    level: "Undergraduate level"
-                },
-                {
-                    period: "Aug 2014 – Dec 2015",
-                    role: "Teacher Assistant to Professor David Bardey",
-                    course: "Introduction to Microeconomics",
-                    level: "Undergraduate level"
+                    period: "2025 – Present",
+                    role: "Assistant Professor",
+                    course: "Principles of Microeconomics",
+                    level: "Undergraduate level, taught in English"
                 }
             ]
         },
@@ -29,12 +23,6 @@ const TeachingExperience = () => {
             location: "New York, United States",
             logo: columbiaLogo,
             positions: [
-                {
-                    period: "Aug 2019 – Dec 2019",
-                    role: "Teacher Assistant to Professor Judith Scott-Clayton",
-                    course: "Economics and Education",
-                    level: "Master's level"
-                },
                 {
                     period: "Aug 2019 – Dec 2019",
                     role: "Teacher Assistant to Professor Judith Scott-Clayton",

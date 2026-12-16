@@ -88,7 +88,7 @@ export default function Home() {
                                 I am an Assistant Professor of Economics at Universidad de Los Andes in Santiago, Chile. I recently completed a postdoctoral fellowship at the Center for International Development at Harvard University, where I collaborated with Professors Asim Khwaja on the Colombia Education Initiative.
                             </p>
                             <p>
-                                I am also a Fellow at the <a href="https://cdep.sipa.columbia.edu/directory/isabela-munevar" target="_blank" rel="noopener noreferrer">Center for Development Economics and Policy (CDEP)</a> at Columbia University.
+                                I am also a Fellow of the <a href="https://cdep.sipa.columbia.edu/directory/isabela-munevar" target="_blank" rel="noopener noreferrer">Center for Development Economics and Policy (CDEP)</a> at Columbia University.
                             </p>
                             <p>
                                 My research focuses on Development Economics and the Economics of Education. I study how different educational models and public policies shape student outcomes, with particular interest in identifying the most effective environments for students with diverse backgrounds.

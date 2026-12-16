@@ -12,7 +12,7 @@ const TeachingExperience = () => {
             logo: uandesLogo,
             positions: [
                 {
-                    period: "Mar 2026 – Present",
+                    period: "2025 – Present",
                     role: "Assistant Professor",
                     course: "Principles of Microeconomics",
                     level: "Undergraduate level, taught in English"

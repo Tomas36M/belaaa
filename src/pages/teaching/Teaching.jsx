@@ -8,7 +8,7 @@ const Teaching = () => {
         {
             institution: "Universidad de Los Andes, Santiago, Chile",
             position: "Assistant Professor of Economics",
-            period: "2024 - Present",
+            period: "2025 - Present",
             courses: [
                 "Principles of Microeconomics (undergraduate, taught in English)",
                 "Development Economics",
